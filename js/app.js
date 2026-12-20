@@ -714,7 +714,7 @@
     stopAudio();
     setPhase('ready');
     $('endTitle').innerHTML = `<span class="et">Stopp!</span><small>${T('deckEmpty')}</small>`;
-    $('endText').textContent = T('allDone', { n: deck.length });
+    $('endText').textContent = T('allDone');
     $('trophy').hidden = true;
     Motion.deckEmpty();
     renderRanking(false);

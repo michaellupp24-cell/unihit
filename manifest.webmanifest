@@ -1,7 +1,7 @@
 {
   "name": "UNIHIT – Das Musik-Ratespiel",
   "short_name": "UNIHIT",
-  "description": "Das Musik-Ratespiel mit 500 Welthits",
+  "description": "Das Musik-Ratespiel mit Welthits",
   "lang": "de",
   "start_url": "./",
   "scope": "./",

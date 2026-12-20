@@ -4499,5 +4499,905 @@ window.RUSHIT_SONGS = [
   "appleId": "1771105935",
   "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/41/42/70414259-14f5-245e-bd79-93c80401d556/mzaf_8687698460653166345.plus.aac.p.m4a",
   "appleUrl": "https://music.apple.com/de/album/apt/1771105914?i=1771105935"
+ },
+ {
+  "title": "Love Me Tender",
+  "artist": "Elvis Presley",
+  "year": 1956,
+  "color": "blau",
+  "appleId": "1032724358",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/97/bb/b597bb52-94e4-7ba1-1996-8cd6844ea1b0/mzaf_10698977477127518663.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/love-me-tender-from-the-20th-century-fox-cinemascope/1032723112?i=1032724358"
+ },
+ {
+  "title": "Diana",
+  "artist": "Paul Anka",
+  "year": 1957,
+  "color": "braun",
+  "appleId": "845225095",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4d/d4/36/4dd436df-1290-fd5d-9f80-8f583f94753f/mzaf_8330632443782822173.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/diana/845225079?i=845225095"
+ },
+ {
+  "title": "Georgia on My Mind",
+  "artist": "Ray Charles",
+  "year": 1960,
+  "color": "gelb",
+  "appleId": "476390356",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/b1/df/7fb1df49-858a-8d7c-7324-f78d471b9b48/mzaf_9840285997430185656.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/georgia-on-my-mind/476385113?i=476390356"
+ },
+ {
+  "title": "Twist and Shout",
+  "artist": "The Beatles",
+  "year": 1963,
+  "color": "gold",
+  "appleId": "1441165136",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/da/74/a1da7475-c355-8ecf-f46a-2ba0e8571561/mzaf_6982524764313957424.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/twist-and-shout/1441164816?i=1441165136"
+ },
+ {
+  "title": "Surfin' U.S.A.",
+  "artist": "The Beach Boys",
+  "year": 1963,
+  "color": "gruen",
+  "appleId": "725823658",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/52/3c/7a523c91-952d-e847-c8b6-9a2645b4583e/mzaf_15248344319460929349.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/surfin-u-s-a/725823104?i=725823658"
+ },
+ {
+  "title": "Ring of Fire",
+  "artist": "Johnny Cash",
+  "year": 1963,
+  "color": "lachs",
+  "appleId": "322994232",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/f9/16/b5f9167e-2a6a-1025-b739-1178b1479c57/mzaf_15096968659003961532.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/ring-of-fire/322994208?i=322994232"
+ },
+ {
+  "title": "Can't Buy Me Love",
+  "artist": "The Beatles",
+  "year": 1964,
+  "color": "lila",
+  "appleId": "1441164423",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/1d/4b/1c1d4b36-db20-02bd-d867-0808fdbb120d/mzaf_12888580731973632250.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/cant-buy-me-love/1441164416?i=1441164423"
+ },
+ {
+  "title": "Eleanor Rigby",
+  "artist": "The Beatles",
+  "year": 1966,
+  "color": "rosa",
+  "appleId": "1643395719",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/45/11/5f451168-bc78-9a27-c669-1ce4176c9e4d/mzaf_16420290114644914330.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/eleanor-rigby-mono/1643394501?i=1643395719"
+ },
+ {
+  "title": "Come Together",
+  "artist": "The Beatles",
+  "year": 1969,
+  "color": "rot",
+  "appleId": "1441164430",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/65/7c/26657c20-9fec-56d6-55ff-61a76996f19b/mzaf_6128091568231335556.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/come-together/1441164426?i=1441164430"
+ },
+ {
+  "title": "You Can't Hurry Love",
+  "artist": "The Supremes",
+  "year": 1966,
+  "color": "tuerkis",
+  "appleId": "1443094110",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/57/15/3d571535-6159-992d-63eb-208821a9ec8c/mzaf_17116673928935373944.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/you-cant-hurry-love/1443093429?i=1443094110"
+ },
+ {
+  "title": "Somebody to Love",
+  "artist": "Jefferson Airplane",
+  "year": 1967,
+  "color": "blau",
+  "appleId": "829229243",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f1/25/02/f1250242-0c3e-e35a-476d-f6e5fbefb7d3/mzaf_2285487439361394676.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/somebody-to-love-original/829229066?i=829229243"
+ },
+ {
+  "title": "Sympathy for the Devil",
+  "artist": "The Rolling Stones",
+  "year": 1968,
+  "color": "braun",
+  "appleId": "1440760772",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/53/7f/1c537fa8-b2ce-8aca-407f-f8572d8a4ad6/mzaf_9944767319766948448.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/sympathy-for-the-devil/1440759277?i=1440760772"
+ },
+ {
+  "title": "Angie",
+  "artist": "The Rolling Stones",
+  "year": 1973,
+  "color": "gelb",
+  "appleId": "1440853240",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/b2/be/8db2be94-eb8c-f42c-00d2-1fdd20639f51/mzaf_14703098676603789586.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/angie/1440852826?i=1440853240"
+ },
+ {
+  "title": "Black Magic Woman",
+  "artist": "Santana",
+  "year": 1970,
+  "color": "gold",
+  "appleId": "282804387",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/4c/19/8e/4c198e1c-9587-8a67-d0f8-8f6e6ab6e70d/mzaf_15822737496409781235.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/black-magic-woman/282804363?i=282804387"
+ },
+ {
+  "title": "Riders on the Storm",
+  "artist": "The Doors",
+  "year": 1971,
+  "color": "gruen",
+  "appleId": "640047752",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/1d/59/ba1d598c-e369-bb90-178d-de4be5ec642b/mzaf_14953698594657028707.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/riders-on-the-storm/640047463?i=640047752"
+ },
+ {
+  "title": "Lean on Me",
+  "artist": "Bill Withers",
+  "year": 1972,
+  "color": "lachs",
+  "appleId": "1069413349",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/62/c1/fe62c15b-f1af-062a-75d7-c01de1cc1de7/mzaf_3827509477676246613.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/lean-on-me/1069412695?i=1069413349"
+ },
+ {
+  "title": "Walk on the Wild Side",
+  "artist": "Lou Reed",
+  "year": 1972,
+  "color": "lila",
+  "appleId": "976827230",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/87/97/c6879798-26af-063b-0ee1-549e5dbdcc3a/mzaf_186424191521853168.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/walk-on-the-wild-side/976826793?i=976827230"
+ },
+ {
+  "title": "Knockin' on Heaven's Door",
+  "artist": "Bob Dylan",
+  "year": 1973,
+  "color": "rosa",
+  "appleId": "1443138135",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/98/30/c2/9830c2ee-489a-42f3-26f6-71487ea13a85/mzaf_7180502925203200251.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/knockin-on-heavens-door/1443137735?i=1443138135"
+ },
+ {
+  "title": "I'm Still Standing",
+  "artist": "Elton John",
+  "year": 1983,
+  "color": "rot",
+  "appleId": "1452865258",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/10/57/62105794-0d96-454b-47c2-d7d3781a62f6/mzaf_16554743863509593846.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/im-still-standing/1452863377?i=1452865258"
+ },
+ {
+  "title": "Walk This Way",
+  "artist": "Aerosmith",
+  "year": 1975,
+  "color": "tuerkis",
+  "appleId": "1883816638",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/b1/0f/3eb10f87-8aad-804c-3b0b-2a4936d16d90/mzaf_13823899103250095853.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/walk-this-way/1883816624?i=1883816638"
+ },
+ {
+  "title": "Fernando",
+  "artist": "ABBA",
+  "year": 1976,
+  "color": "blau",
+  "appleId": "1440816977",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/cc/72/34cc72c2-c23a-9d5b-b913-e50492d78236/mzaf_12555690633922582442.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/fernando/1440816833?i=1440816977"
+ },
+ {
+  "title": "Go Your Own Way",
+  "artist": "Fleetwood Mac",
+  "year": 1976,
+  "color": "braun",
+  "appleId": "594061859",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/37/68/d1376853-ec1e-cce0-4ac9-2e98fc9d9c51/mzaf_7672022765745493173.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/go-your-own-way/594061854?i=594061859"
+ },
+ {
+  "title": "Baker Street",
+  "artist": "Gerry Rafferty",
+  "year": 1978,
+  "color": "gelb",
+  "appleId": "693693222",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a5/c6/22/a5c62235-ff6f-3e99-1e2b-9c70f1f135a2/mzaf_6990592057100830008.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/baker-street/693692833?i=693693222"
+ },
+ {
+  "title": "Hold the Line",
+  "artist": "Toto",
+  "year": 1978,
+  "color": "gold",
+  "appleId": "269289323",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/a5/c3/58a5c3c0-e441-e973-7155-cb2651343a3e/mzaf_11512758407722760666.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/hold-the-line/269289313?i=269289323"
+ },
+ {
+  "title": "Don't Bring Me Down",
+  "artist": "Electric Light Orchestra",
+  "year": 1979,
+  "color": "gruen",
+  "appleId": "280839411",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/b8/04/92b804d3-4791-d5c8-6578-70d2f37e5443/mzaf_17679819562541918290.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/dont-bring-me-down/280839410?i=280839411"
+ },
+ {
+  "title": "Boogie Wonderland",
+  "artist": "Earth, Wind & Fire",
+  "year": 1979,
+  "color": "lachs",
+  "appleId": "1099293481",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/9c/eb/749cebd3-5202-1378-fa00-35932bc850a4/mzaf_18390376803301059611.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/boogie-wonderland/1099292795?i=1099293481"
+ },
+ {
+  "title": "You Shook Me All Night Long",
+  "artist": "AC/DC",
+  "year": 1980,
+  "color": "lila",
+  "appleId": "574050607",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/3a/f1/373af1af-20e2-cf85-ac54-13d99531667a/mzaf_14967856267404443580.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/you-shook-me-all-night-long/574050396?i=574050607"
+ },
+ {
+  "title": "Thunderstruck",
+  "artist": "AC/DC",
+  "year": 1990,
+  "color": "rosa",
+  "appleId": "575998661",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/cb/bb/11cbbbcc-49f3-11e2-cbe9-9f8c02ce390f/mzaf_13150709707479713449.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/thunderstruck/575998519?i=575998661"
+ },
+ {
+  "title": "9 to 5",
+  "artist": "Dolly Parton",
+  "year": 1980,
+  "color": "rot",
+  "appleId": "1641626089",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/33/ac/d633aca9-2f41-0181-2b27-b990fd0a327c/mzaf_2907994200770646781.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/9-to-5/1641622888?i=1641626089"
+ },
+ {
+  "title": "Enola Gay",
+  "artist": "Orchestral Manoeuvres in the Dark",
+  "year": 1980,
+  "color": "tuerkis",
+  "appleId": "714776989",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/e9/04/89e90415-fe86-d540-8e38-7043fe5f868e/mzaf_3201025594381344233.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/enola-gay/714776809?i=714776989"
+ },
+ {
+  "title": "Physical",
+  "artist": "Olivia Newton-John",
+  "year": 1981,
+  "color": "blau",
+  "appleId": "1880871417",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/6c/ba/c46cba4a-7b51-68e9-3f51-7a0d989376df/mzaf_10922524826765059840.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/physical-remastered-2021/1880871403?i=1880871417"
+ },
+ {
+  "title": "Bette Davis Eyes",
+  "artist": "Kim Carnes",
+  "year": 1981,
+  "color": "braun",
+  "appleId": "713030328",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/b6/da/65b6da2a-65e0-ca95-cfe5-873f2f29702f/mzaf_3304290992000256081.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/bette-davis-eyes/713030273?i=713030328"
+ },
+ {
+  "title": "Maniac",
+  "artist": "Michael Sembello",
+  "year": 1983,
+  "color": "gelb",
+  "appleId": "1425259944",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/54/a2/af54a2e6-07d7-f8c7-110a-f737d9190bbf/mzaf_8393871627689742237.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/maniac/1425259305?i=1425259944"
+ },
+ {
+  "title": "Moonlight Shadow",
+  "artist": "Mike Oldfield",
+  "year": 1983,
+  "color": "gold",
+  "appleId": "1440657522",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/30/83/3c308391-67f8-ba65-042e-cf6de39537cc/mzaf_16912133402416871385.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/moonlight-shadow/1440657330?i=1440657522"
+ },
+ {
+  "title": "Relax",
+  "artist": "Frankie Goes to Hollywood",
+  "year": 1983,
+  "color": "gruen",
+  "appleId": "1367995995",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/26/88/c826882d-2676-9837-0a84-02e2b997f4c5/mzaf_13398324628602992219.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/relax/1367992369?i=1367995995"
+ },
+ {
+  "title": "Self Control",
+  "artist": "Laura Branigan",
+  "year": 1984,
+  "color": "lachs",
+  "appleId": "332666166",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/73/f6/5a73f64d-ad41-6cfc-0e85-741e4f63bc68/mzaf_9034753905038821643.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/self-control/332665999?i=332666166"
+ },
+ {
+  "title": "Big in Japan",
+  "artist": "Alphaville",
+  "year": 1984,
+  "color": "lila",
+  "appleId": "1623347535",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/78/c2/5a78c273-9f00-9453-6f19-25673f2f88dd/mzaf_16763187916977805014.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/big-in-japan-2019-remaster/1623347333?i=1623347535"
+ },
+ {
+  "title": "Smalltown Boy",
+  "artist": "Bronski Beat",
+  "year": 1984,
+  "color": "rosa",
+  "appleId": "1452205330",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/90/5a/0c905a14-b36c-1dee-7c97-cbf8bc0f9f62/mzaf_2345699863591731395.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/smalltown-boy/1452205327?i=1452205330"
+ },
+ {
+  "title": "Shout",
+  "artist": "Tears for Fears",
+  "year": 1984,
+  "color": "rot",
+  "appleId": "1440813509",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/dc/a2/d8dca290-f445-0f78-f9d9-12104cf4ec3e/mzaf_6118928587616054721.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/shout/1440813508?i=1440813509"
+ },
+ {
+  "title": "Material Girl",
+  "artist": "Madonna",
+  "year": 1984,
+  "color": "tuerkis",
+  "appleId": "80812061",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/82/8f/53828f55-3edf-1392-0f33-7451c34686af/mzaf_17589963762135019962.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/material-girl/80812428?i=80812061"
+ },
+ {
+  "title": "Frozen",
+  "artist": "Madonna",
+  "year": 1998,
+  "color": "blau",
+  "appleId": "952683",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/7d/5e/857d5e80-5925-1acf-84f5-061b1d96bae6/mzaf_603663357423777351.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/frozen/952887?i=952683"
+ },
+ {
+  "title": "The Power of Love",
+  "artist": "Huey Lewis & The News",
+  "year": 1985,
+  "color": "braun",
+  "appleId": "1644388797",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/d2/55/32d25536-0192-548c-712c-6e958c14727a/mzaf_6239095163642397073.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/the-power-of-love-from-back-to-the-future-soundtrack/1644388796?i=1644388797"
+ },
+ {
+  "title": "Kiss",
+  "artist": "Prince",
+  "year": 1986,
+  "color": "gelb",
+  "appleId": "260336471",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/48/98/da48985c-a43a-df20-e795-3a9c8dd193bb/mzaf_13129356430453756419.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/kiss/260336005?i=260336471"
+ },
+ {
+  "title": "Venus",
+  "artist": "Bananarama",
+  "year": 1986,
+  "color": "gold",
+  "appleId": "1299157681",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/82/ce/9682ce45-2747-21a6-892a-92f1e1f5db42/mzaf_3772909446153261518.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/venus/1299157371?i=1299157681"
+ },
+ {
+  "title": "You Give Love a Bad Name",
+  "artist": "Bon Jovi",
+  "year": 1986,
+  "color": "gruen",
+  "appleId": "1422954999",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/3f/80/153f8055-1bc2-d175-a256-0551a72e1300/mzaf_7956543147956949979.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/you-give-love-a-bad-name/1422954626?i=1422954999"
+ },
+ {
+  "title": "I Still Haven't Found What I'm Looking For",
+  "artist": "U2",
+  "year": 1987,
+  "color": "lachs",
+  "appleId": "1440894773",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/38/48/28384837-3d3f-6816-06a3-532329248f55/mzaf_14884288596543015891.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/i-still-havent-found-what-im-looking-for/1440894594?i=1440894773"
+ },
+ {
+  "title": "The Look",
+  "artist": "Roxette",
+  "year": 1988,
+  "color": "lila",
+  "appleId": "935672093",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/c7/7d/2dc77d95-3f40-357a-29fa-52cfa4a7a3da/mzaf_688880961171024164.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/the-look/935672091?i=935672093"
+ },
+ {
+  "title": "Eternal Flame",
+  "artist": "The Bangles",
+  "year": 1989,
+  "color": "rosa",
+  "appleId": "291417924",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/14/eb/5814eb7f-2ff5-69b9-1c73-18e01b3ddbcd/mzaf_3240814755695301244.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/eternal-flame/291417870?i=291417924"
+ },
+ {
+  "title": "Friday I'm in Love",
+  "artist": "The Cure",
+  "year": 1992,
+  "color": "rot",
+  "appleId": "1634668183",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/c5/96/08c59631-d6d5-bfcb-1362-5818906836ce/mzaf_15334492071595896961.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/friday-im-in-love-remastered-2022/1634667788?i=1634668183"
+ },
+ {
+  "title": "Come as You Are",
+  "artist": "Nirvana",
+  "year": 1991,
+  "color": "tuerkis",
+  "appleId": "1440783636",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/55/17/88551793-f12c-c809-2657-bea5256c7aa0/mzaf_4166033993768096448.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/come-as-you-are/1440783617?i=1440783636"
+ },
+ {
+  "title": "Creep",
+  "artist": "Radiohead",
+  "year": 1992,
+  "color": "blau",
+  "appleId": "1097862231",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/07/a1/9107a13f-9179-34a9-89d6-a9569777195c/mzaf_9360083878255871917.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/creep/1097862062?i=1097862231"
+ },
+ {
+  "title": "Killing in the Name",
+  "artist": "Rage Against the Machine",
+  "year": 1992,
+  "color": "braun",
+  "appleId": "191450927",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/53/bd/cf53bd84-22d0-e432-d11b-f12b8c0970ea/mzaf_3343577652528791149.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/killing-in-the-name/191450810?i=191450927"
+ },
+ {
+  "title": "Everybody Hurts",
+  "artist": "R.E.M.",
+  "year": 1992,
+  "color": "gelb",
+  "appleId": "1422694413",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/9d/9e/339d9e20-cefa-afee-679d-52e12cd72e75/mzaf_8997101116035124509.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/everybody-hurts/1422693791?i=1422694413"
+ },
+ {
+  "title": "No Limit",
+  "artist": "2 Unlimited",
+  "year": 1993,
+  "color": "gold",
+  "appleId": "1537984200",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/f7/5f/90f75f7b-1c8d-3b7f-b538-a9c3245a7398/mzaf_18045952777873120519.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/no-limit/1537984199?i=1537984200"
+ },
+ {
+  "title": "The Rhythm of the Night",
+  "artist": "Corona",
+  "year": 1993,
+  "color": "gruen",
+  "appleId": "1821144998",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/b2/d8/c5b2d89d-d7c6-83c4-57ba-c29856b769b0/mzaf_15102352144653368581.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/the-rhythm-of-the-night/1821144690?i=1821144998"
+ },
+ {
+  "title": "Insomnia",
+  "artist": "Faithless",
+  "year": 1995,
+  "color": "lachs",
+  "appleId": "282789224",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/3b/69/c33b69e1-976d-2558-51aa-e7dd4e444e0a/mzaf_6968395987733036746.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/insomnia/282789204?i=282789224"
+ },
+ {
+  "title": "Children",
+  "artist": "Robert Miles",
+  "year": 1995,
+  "color": "lila",
+  "appleId": "1604576402",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/77/c0/f277c0e5-19c8-2d75-658d-425c3bb489bc/mzaf_1071311540559871150.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/children/1604576399?i=1604576402"
+ },
+ {
+  "title": "Earth Song",
+  "artist": "Michael Jackson",
+  "year": 1995,
+  "color": "rosa",
+  "appleId": "655264743",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/95/46/6995464e-9b1e-eabb-1cf4-2a318fa96e13/mzaf_10366477796437143396.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/earth-song/655260476?i=655264743"
+ },
+ {
+  "title": "They Don't Care About Us",
+  "artist": "Michael Jackson",
+  "year": 1995,
+  "color": "rot",
+  "appleId": "655264197",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/f9/f5/66f9f5f4-0c2b-9537-0c84-fe95e7d25438/mzaf_17582030504760184570.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/they-dont-care-about-us/655260476?i=655264197"
+ },
+ {
+  "title": "Firestarter",
+  "artist": "The Prodigy",
+  "year": 1996,
+  "color": "tuerkis",
+  "appleId": "1136814058",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/9f/29/699f2903-6ea1-6747-88a1-25c1d9aa88ed/mzaf_867960349925757961.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/firestarter/1136813410?i=1136814058"
+ },
+ {
+  "title": "Everlong",
+  "artist": "Foo Fighters",
+  "year": 1997,
+  "color": "blau",
+  "appleId": "362133505",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/25/c7/3525c700-8776-5b4d-fdd2-7754b26c7fbf/mzaf_10256655135081434791.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/everlong/362133451?i=362133505"
+ },
+ {
+  "title": "Music Sounds Better with You",
+  "artist": "Stardust",
+  "year": 1998,
+  "color": "braun",
+  "appleId": "1472251299",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/48/37/0a/48370a8e-7800-a8e3-bb0c-870049366529/mzaf_11073762965865818798.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/music-sounds-better-with-you/1472251125?i=1472251299"
+ },
+ {
+  "title": "Boom, Boom, Boom, Boom!!",
+  "artist": "Vengaboys",
+  "year": 1998,
+  "color": "gelb",
+  "appleId": "1631123484",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/af/43/88af4376-34c7-f897-0b77-914257ed1e5d/mzaf_1271337608534507316.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/boom-boom-boom-boom/1631123468?i=1631123484"
+ },
+ {
+  "title": "Californication",
+  "artist": "Red Hot Chili Peppers",
+  "year": 1999,
+  "color": "gold",
+  "appleId": "948446135",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/0f/c3/a80fc353-0d46-2bae-fcb5-3309a8dab291/mzaf_14016528946754054551.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/californication/948446127?i=948446135"
+ },
+ {
+  "title": "Say My Name",
+  "artist": "Destiny's Child",
+  "year": 1999,
+  "color": "gruen",
+  "appleId": "266809802",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/b5/e9/04b5e9fa-35a0-73ea-e79f-2ceac7a19b88/mzaf_15538400809119445402.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/say-my-name/266809606?i=266809802"
+ },
+ {
+  "title": "Bye Bye Bye",
+  "artist": "*NSYNC",
+  "year": 2000,
+  "color": "lachs",
+  "appleId": "254906599",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/3b/7b/0b3b7bcd-bdad-d498-fc77-5bf04ea2f103/mzaf_18122957490252221097.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/bye-bye-bye/254906562?i=254906599"
+ },
+ {
+  "title": "Rock DJ",
+  "artist": "Robbie Williams",
+  "year": 2000,
+  "color": "lila",
+  "appleId": "725812176",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/34/5c/22345cd2-50b9-7ce3-3aba-2692fe4abfa3/mzaf_13750264819579223208.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/rock-dj/725812107?i=725812176"
+ },
+ {
+  "title": "The Scientist",
+  "artist": "Coldplay",
+  "year": 2002,
+  "color": "rosa",
+  "appleId": "1122776155",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/a6/27/aea62715-e6ae-9562-ba81-1f969a2ee2fa/mzaf_9054259057357054559.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/the-scientist/1122775993?i=1122776155"
+ },
+ {
+  "title": "Cry Me a River",
+  "artist": "Justin Timberlake",
+  "year": 2002,
+  "color": "rot",
+  "appleId": "252606592",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/2f/13/f92f132d-8336-b7af-cbd6-aa62a78d0fbc/mzaf_13014445371283907307.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/cry-me-a-river/252606580?i=252606592"
+ },
+ {
+  "title": "Numb",
+  "artist": "Linkin Park",
+  "year": 2003,
+  "color": "tuerkis",
+  "appleId": "528437514",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/dc/45/93dc455c-483f-8931-ef2e-cec30e2ed4bb/mzaf_3013383482601094146.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/numb/528435845?i=528437514"
+ },
+ {
+  "title": "Boulevard of Broken Dreams",
+  "artist": "Green Day",
+  "year": 2004,
+  "color": "blau",
+  "appleId": "554865189",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/68/4a/a1/684aa1da-9113-4058-bc95-029080819aef/mzaf_2623532880798910665.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/boulevard-of-broken-dreams/554865100?i=554865189"
+ },
+ {
+  "title": "American Idiot",
+  "artist": "Green Day",
+  "year": 2004,
+  "color": "braun",
+  "appleId": "554865107",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/eb/a3/f5/eba3f5cf-bf7c-bb8e-c0df-8c71b9c9953a/mzaf_10355199749319281772.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/american-idiot/554865100?i=554865107"
+ },
+ {
+  "title": "Take Me Out",
+  "artist": "Franz Ferdinand",
+  "year": 2004,
+  "color": "gelb",
+  "appleId": "315844084",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/e8/b9/bee8b9cc-c37f-ea31-1372-5a77d974200c/mzaf_9120925538604726257.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/take-me-out/315843479?i=315844084"
+ },
+ {
+  "title": "Somewhere Only We Know",
+  "artist": "Keane",
+  "year": 2004,
+  "color": "gold",
+  "appleId": "1440798037",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/58/cd/e058cd51-e8c2-29a9-4d47-bb45c9d97df7/mzaf_613167147587740918.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/somewhere-only-we-know/1440798025?i=1440798037"
+ },
+ {
+  "title": "Candy Shop",
+  "artist": "50 Cent feat. Olivia",
+  "year": 2005,
+  "color": "gruen",
+  "appleId": "1440877262",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/76/d5/c676d53e-8ca3-13f8-ec9d-424d0be4a27b/mzaf_6478855532807210502.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/candy-shop-feat-olivia/1440877068?i=1440877262"
+ },
+ {
+  "title": "Gold Digger",
+  "artist": "Kanye West feat. Jamie Foxx",
+  "year": 2005,
+  "color": "lachs",
+  "appleId": "1440763833",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/1c/48/ec1c483c-d196-1c4f-d8e3-320d740c3f96/mzaf_7998854062663791888.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/gold-digger-feat-jamie-foxx/1440763821?i=1440763833"
+ },
+ {
+  "title": "Don't Cha",
+  "artist": "The Pussycat Dolls",
+  "year": 2005,
+  "color": "lila",
+  "appleId": "1894115226",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/c6/ee/1fc6eef6-d773-070a-71e2-3c55a2be9974/mzaf_16300149430598820130.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/dont-cha/1894115225?i=1894115226"
+ },
+ {
+  "title": "Back to Black",
+  "artist": "Amy Winehouse",
+  "year": 2006,
+  "color": "rosa",
+  "appleId": "1440856228",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/d7/bf/e2d7bffb-affd-eae0-dcb8-a47ba2bba259/mzaf_4498279717793174345.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/back-to-black/1440856219?i=1440856228"
+ },
+ {
+  "title": "Don't Stop the Music",
+  "artist": "Rihanna",
+  "year": 2007,
+  "color": "rot",
+  "appleId": "1444582215",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/cc/3d/0acc3d35-21bd-710e-77f9-1e1103ed378f/mzaf_7863732795843551350.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/dont-stop-the-music/1444581904?i=1444582215"
+ },
+ {
+  "title": "Diamonds",
+  "artist": "Rihanna",
+  "year": 2012,
+  "color": "tuerkis",
+  "appleId": "1443232440",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/6a/f3/206af306-c50e-6246-5d37-7fdf72eea77a/mzaf_15984864802690379945.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/diamonds/1443232426?i=1443232440"
+ },
+ {
+  "title": "Grenade",
+  "artist": "Bruno Mars",
+  "year": 2010,
+  "color": "blau",
+  "appleId": "578054243",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/6e/8f/1e6e8f49-78fd-9698-1695-500c6fca0732/mzaf_6544273501395670591.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/grenade/578054234?i=578054243"
+ },
+ {
+  "title": "Locked Out of Heaven",
+  "artist": "Bruno Mars",
+  "year": 2012,
+  "color": "braun",
+  "appleId": "572179973",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/c4/63/2ac46392-5607-f9c9-3825-3899dad926ba/mzaf_10428618746478086475.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/locked-out-of-heaven/572179738?i=572179973"
+ },
+ {
+  "title": "Teenage Dream",
+  "artist": "Katy Perry",
+  "year": 2010,
+  "color": "gelb",
+  "appleId": "716340879",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/de/84/81de84a9-5459-fe02-3300-a1b7d1878c7f/mzaf_2259510116543936041.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/teenage-dream/716340563?i=716340879"
+ },
+ {
+  "title": "Roar",
+  "artist": "Katy Perry",
+  "year": 2013,
+  "color": "gold",
+  "appleId": "1440871461",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/34/1c/f7341c33-1700-532e-7ea8-96de11fded75/mzaf_6385185390030709554.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/roar/1440871208?i=1440871461"
+ },
+ {
+  "title": "Don't You Worry Child",
+  "artist": "Swedish House Mafia feat. John Martin",
+  "year": 2012,
+  "color": "gruen",
+  "appleId": "6798410339",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/b8/81/f0b88108-6ee2-bf12-6e6c-3e908aabbb56/mzaf_1314931483187521108.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/dont-you-worry-child-feat-john-martin/6798410313?i=6798410339"
+ },
+ {
+  "title": "Do I Wanna Know?",
+  "artist": "Arctic Monkeys",
+  "year": 2013,
+  "color": "lachs",
+  "appleId": "663097965",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/cb/ba/71cbbaa1-016b-0e73-dfc2-9f4ede9ddfc0/mzaf_16266777024198047150.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/do-i-wanna-know/663097964?i=663097965"
+ },
+ {
+  "title": "Rude",
+  "artist": "MAGIC!",
+  "year": 2013,
+  "color": "lila",
+  "appleId": "881629103",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/32/08/413208e4-3d6e-eddc-b9b9-8fc7f1040e08/mzaf_80700342777456642.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/rude/881629097?i=881629103"
+ },
+ {
+  "title": "Sorry",
+  "artist": "Justin Bieber",
+  "year": 2015,
+  "color": "rosa",
+  "appleId": "1440829610",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/eb/29/66eb29c0-c2f9-d9df-8af3-3bf2562c9d7c/mzaf_4099789285264521999.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/sorry/1440829460?i=1440829610"
+ },
+ {
+  "title": "Stressed Out",
+  "artist": "Twenty One Pilots",
+  "year": 2015,
+  "color": "rot",
+  "appleId": "974485474",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/74/e8/a974e8f2-0693-9371-bb6c-87047a486254/mzaf_1898989387861959316.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/stressed-out/974485462?i=974485474"
+ },
+ {
+  "title": "Starboy",
+  "artist": "The Weeknd feat. Daft Punk",
+  "year": 2016,
+  "color": "tuerkis",
+  "appleId": "1550878097",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/41/15/8a41159d-39ea-c272-f68d-70ee068ff576/mzaf_12805400252257971934.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/starboy-feat-daft-punk/1550877895?i=1550878097"
+ },
+ {
+  "title": "Save Your Tears",
+  "artist": "The Weeknd",
+  "year": 2020,
+  "color": "blau",
+  "appleId": "1550877897",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/99/ae/7899aee3-3d13-af49-56ab-4d0bc86a8620/mzaf_12088474082104502705.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/save-your-tears/1550877895?i=1550877897"
+ },
+ {
+  "title": "Perfect",
+  "artist": "Ed Sheeran",
+  "year": 2017,
+  "color": "braun",
+  "appleId": "1193700926",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/66/82/516682ee-7f6c-65d3-9dcf-3b4010bfd84d/mzaf_17833660519500156871.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/perfect/1193700802?i=1193700926"
+ },
+ {
+  "title": "HUMBLE.",
+  "artist": "Kendrick Lamar",
+  "year": 2017,
+  "color": "gelb",
+  "appleId": "1440907873",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/f5/c7/2df5c74f-bda4-a0e1-82f6-c2960a76edd9/mzaf_1647179774139046115.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/humble/1440907513?i=1440907873"
+ },
+ {
+  "title": "rockstar",
+  "artist": "Post Malone feat. 21 Savage",
+  "year": 2017,
+  "color": "gold",
+  "appleId": "1373506170",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/37/94/223794d5-e415-e646-a1c6-a52f178f9c82/mzaf_4256851832513251175.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/rockstar-feat-21-savage/1373504837?i=1373506170"
+ },
+ {
+  "title": "Don't Start Now",
+  "artist": "Dua Lipa",
+  "year": 2019,
+  "color": "gruen",
+  "appleId": "1484322135",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/cd/35/9acd35a1-359b-3ed8-c0b6-b72e53e4b767/mzaf_13835733052143207210.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/dont-start-now/1484322132?i=1484322135"
+ },
+ {
+  "title": "Watermelon Sugar",
+  "artist": "Harry Styles",
+  "year": 2019,
+  "color": "lachs",
+  "appleId": "1485802967",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/2b/cf/8d2bcff6-d284-7c4e-d6e3-9d70d019236a/mzaf_13222308322329291378.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/watermelon-sugar/1485802965?i=1485802967"
+ },
+ {
+  "title": "Cruel Summer",
+  "artist": "Taylor Swift",
+  "year": 2019,
+  "color": "lila",
+  "appleId": "1468058171",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/af/81/44af8168-9609-1b85-5048-ada08dceacf3/mzaf_1341699644335558812.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/cruel-summer/1468058165?i=1468058171"
+ },
+ {
+  "title": "INDUSTRY BABY",
+  "artist": "Lil Nas X & Jack Harlow",
+  "year": 2021,
+  "color": "rosa",
+  "appleId": "1577414972",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/97/7a/51977a71-448a-202a-5e60-756d5dcb6eeb/mzaf_194387576127428058.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/industry-baby/1577414584?i=1577414972"
+ },
+ {
+  "title": "Too Sweet",
+  "artist": "Hozier",
+  "year": 2024,
+  "color": "rot",
+  "appleId": "1738512902",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/f5/dd/01f5dd2e-7efc-124e-f51c-844a561d9666/mzaf_17896125023751881202.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/too-sweet/1738512901?i=1738512902"
+ },
+ {
+  "title": "Golden",
+  "artist": "HUNTR/X",
+  "year": 2025,
+  "color": "tuerkis",
+  "appleId": "1824324836",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/6d/35/2d6d35ee-c766-a96f-8b20-5ac7b714a7b1/mzaf_9531979540111614014.plus.aac.p.m4a",
+  "appleUrl": "https://music.apple.com/de/album/golden/1824324832?i=1824324836"
  }
 ];

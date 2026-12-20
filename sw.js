@@ -1,6 +1,6 @@
 // UNIHIT Service Worker: speichert nur die App selbst (für schnelles Starten).
 // Musik/Hörproben von Apple werden NIE gespeichert, sondern immer live gestreamt.
-const CACHE = 'unihit-v14';
+const CACHE = 'unihit-v51';
 const SHELL = ['./', 'index.html', 'css/style.css', 'js/songs.js', 'js/i18n.js', 'js/colors.js', 'js/music.js', 'js/config.js', 'js/fx.js', 'js/cosmos.js', 'js/stage.js', 'js/motion.js', 'js/years.js', 'js/store.js', 'js/decks.js', 'js/online.js', 'js/app.js', 'js/plop.js',
   'logo.svg', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png',
   'assets/orbit-wide.webp', 'assets/orbit-tall.webp', 'assets/vinyl.webp', 'assets/tape.webp'];
